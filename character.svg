@@ -1,0 +1,116 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="320" height="440" viewBox="0 0 320 440">
+  <defs>
+    <style>
+      /* 整体呼吸浮动 */
+      .breathe {
+        animation: breathe 3.6s ease-in-out infinite;
+        transform-origin: 160px 430px;
+      }
+      @keyframes breathe {
+        0%, 100% { transform: translateY(0); }
+        50%      { transform: translateY(-5px); }
+      }
+
+      /* 眨眼：眼睛沿 Y 轴收缩 */
+      .eye-l { transform-origin: 128px 190px; animation: blink 4.2s infinite; }
+      .eye-r { transform-origin: 192px 190px; animation: blink 4.2s infinite; }
+      @keyframes blink {
+        0%, 90%, 100% { transform: scaleY(1); }
+        94%, 96%      { transform: scaleY(0.08); }
+      }
+
+      /* 呆毛摇摆 */
+      .ahoge {
+        transform-origin: 165px 100px;
+        animation: sway 2.6s ease-in-out infinite;
+      }
+      @keyframes sway {
+        0%, 100% { transform: rotate(-4deg); }
+        50%      { transform: rotate(5deg); }
+      }
+
+      /* 刘海轻微浮动 */
+      .hair-bob { animation: bob 3s ease-in-out infinite; }
+      @keyframes bob {
+        0%, 100% { transform: translateY(0); }
+        50%      { transform: translateY(-1.5px); }
+      }
+
+      /* 腮红呼吸 */
+      .blush { animation: blushPulse 4s ease-in-out infinite; }
+      @keyframes blushPulse {
+        0%, 100% { opacity: 0.45; }
+        50%      { opacity: 0.75; }
+      }
+    </style>
+  </defs>
+
+  <g class="breathe">
+    <!-- 后发 -->
+    <path d="M70 160 Q68 62 160 55 Q252 62 250 160 L256 300 Q252 332 220 342 L100 342 Q68 332 64 300 Z"
+          fill="#5B4B8A"/>
+
+    <!-- 身体 / 衣服 -->
+    <path d="M96 342 Q96 382 82 440 L238 440 Q224 382 224 342 Z"
+          fill="#FFFFFF" stroke="#E6E6E6" stroke-width="1.5"/>
+    <!-- 领结 -->
+    <path d="M160 348 L138 336 L138 360 Z" fill="#FF6B9D"/>
+    <path d="M160 348 L182 336 L182 360 Z" fill="#FF6B9D"/>
+    <circle cx="160" cy="348" r="5.5" fill="#FF4D8D"/>
+
+    <!-- 脖子 -->
+    <rect x="144" y="270" width="32" height="80" rx="10" fill="#FFD9C0"/>
+
+    <!-- 头部 -->
+    <ellipse cx="160" cy="185" rx="82" ry="90" fill="#FFE8D6"/>
+
+    <!-- 耳朵 -->
+    <ellipse cx="79" cy="198" rx="11" ry="17" fill="#FFD9C0"/>
+    <ellipse cx="241" cy="198" rx="11" ry="17" fill="#FFD9C0"/>
+
+    <!-- 腮红 -->
+    <ellipse class="blush" cx="110" cy="218" rx="16" ry="9" fill="#FF9EB5"/>
+    <ellipse class="blush" cx="210" cy="218" rx="16" ry="9" fill="#FF9EB5"/>
+
+    <!-- 眉毛 -->
+    <path d="M108 162 Q122 154 140 160" fill="none" stroke="#5B4B8A" stroke-width="3" stroke-linecap="round"/>
+    <path d="M180 160 Q198 154 212 162" fill="none" stroke="#5B4B8A" stroke-width="3" stroke-linecap="round"/>
+
+    <!-- 左眼 -->
+    <g class="eye-l">
+      <ellipse cx="128" cy="190" rx="17" ry="22" fill="#FFFFFF"/>
+      <ellipse cx="128" cy="192" rx="11" ry="15" fill="#4A90D9"/>
+      <circle cx="124" cy="186" r="4" fill="#FFFFFF"/>
+      <circle cx="133" cy="198" r="2" fill="#FFFFFF"/>
+    </g>
+
+    <!-- 右眼 -->
+    <g class="eye-r">
+      <ellipse cx="192" cy="190" rx="17" ry="22" fill="#FFFFFF"/>
+      <ellipse cx="192" cy="192" rx="11" ry="15" fill="#4A90D9"/>
+      <circle cx="188" cy="186" r="4" fill="#FFFFFF"/>
+      <circle cx="197" cy="198" r="2" fill="#FFFFFF"/>
+    </g>
+
+    <!-- 嘴巴 -->
+    <path d="M152 232 Q160 241 168 232" fill="none" stroke="#C97B6E" stroke-width="2.5" stroke-linecap="round"/>
+
+    <!-- 前发 / 刘海 -->
+    <path class="hair-bob"
+          d="M80 180
+             Q74 92 160 82
+             Q246 92 240 180
+             Q226 146 216 130
+             Q206 160 190 132
+             Q175 165 160 132
+             Q145 165 130 132
+             Q114 160 104 130
+             Q94 146 80 180 Z"
+          fill="#5B4B8A"/>
+
+    <!-- 呆毛 -->
+    <path class="ahoge"
+          d="M165 100 Q150 62 176 46 Q196 36 202 58"
+          fill="none" stroke="#5B4B8A" stroke-width="8" stroke-linecap="round"/>
+  </g>
+</svg>
