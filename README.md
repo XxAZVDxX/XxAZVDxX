@@ -1,5 +1,3 @@
-## Hi there 👋
-
 <p align="center">
   <img src="./github-stats.svg" alt="Johnny Chan — GitHub profile card" width="860" />
 </p>
