@@ -1,0 +1,88 @@
+name: Sync profile card
+
+# 这张卡片由个人网站 https://azvd-personal-website.pages.dev/api/card.svg 生成，
+# 数据来自网站的 about 页（GitHub / Bilibili / YouTube 统计 + 教育 / 技能 / 获奖 / 项目链接）。
+# 这里每天拉一次，内容有变化才提交，因此 README 里的 github-stats.svg 始终是最新的。
+# 只用内置 GITHUB_TOKEN 推送到本仓库，不需要配置任何 Secret。
+
+on:
+  schedule:
+    # 每天 03:17（UTC）拉一次；GitHub 定时任务可能延迟，不影响正确性
+    - cron: '17 3 * * *'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: sync-profile-card
+  cancel-in-progress: true
+
+env:
+  CARD_URL: 'https://azvd-personal-website.pages.dev/api/card.svg'
+  CARD_PATH: 'github-stats.svg'
+
+jobs:
+  sync:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+
+      - name: Download card
+        run: |
+          set -euo pipefail
+          # 带一个时间戳参数绕过 CDN 的 1 小时缓存（Pages 侧是 max-age=3600）
+          curl -fsSL --retry 3 --retry-delay 5 -m 60 \
+            "${CARD_URL}?t=$(date +%s)" -o /tmp/card.svg
+
+          # 生成器不输出 XML 声明之外的多余内容，这里只做基本体检：
+          # 必须是 svg、必须带 width/height，否则宁可不更新，保留上一版
+          if ! head -c 200 /tmp/card.svg | grep -q '<svg'; then
+            echo "::error::下载到的内容不是 SVG：$(head -c 200 /tmp/card.svg)"
+            exit 1
+          fi
+          if ! grep -q 'height=' /tmp/card.svg; then
+            echo "::error::SVG 缺少 height 属性，GitHub 不会渲染。"
+            exit 1
+          fi
+          echo "拿到 $(wc -c < /tmp/card.svg) 字节的 SVG。"
+
+      - name: Commit if changed
+        run: |
+          set -euo pipefail
+
+          # 卡片里带 "updated YYYY-MM-DD UTC"，日期每天都会变；
+          # 这里把它归一化后再比较，避免「数据没变但每天一个空提交」。
+          normalize() {
+            sed -E 's/updated [0-9]{4}-[0-9]{2}-[0-9]{2} UTC/updated SNAPSHOT UTC/g' "$1"
+          }
+
+          if [ -f "$CARD_PATH" ] && [ "$(normalize /tmp/card.svg)" = "$(normalize "$CARD_PATH")" ]; then
+            echo "卡片内容未变化，不产生提交。"
+            exit 0
+          fi
+
+          cp /tmp/card.svg "$CARD_PATH"
+
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git add "$CARD_PATH"
+          if git diff --staged --quiet; then
+            echo "无实际改动，跳过提交。"
+            exit 0
+          fi
+          git commit -m "chore(card): 同步个人网站生成的 profile 卡片"
+
+          # 定时任务可能与人工推送撞车，拉一次再推，最多重试 3 次
+          for attempt in 1 2 3; do
+            if git push origin "HEAD:${GITHUB_REF_NAME}"; then
+              echo "已推送。"
+              exit 0
+            fi
+            echo "第 ${attempt} 次推送失败，先 rebase 到远端最新再重试"
+            git pull --rebase --autostash origin "${GITHUB_REF_NAME}" || true
+            sleep 5
+          done
+          echo "::error::卡片提交推送失败，请检查 workflow 的 contents: write 权限。"
+          exit 1
