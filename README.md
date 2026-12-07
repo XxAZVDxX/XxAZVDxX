@@ -1,9 +1,9 @@
 <p align="center">
-  <a href="https://azvd-personal-website.pages.dev"><img src="./github-profile.svg" alt="Johnny Chan — GitHub profile card" width="860" /></a>
+  <a href="https://azvd-personal-website.pages.dev/about/"><img src="./github-profile.svg" alt="Johnny Chan — GitHub profile card" width="860" /></a>
 </p>
 
 <p align="center">
-  <a href="https://azvd-personal-website.pages.dev"><img src="./github-stats-detail.svg" alt="GitHub contributions, activity, languages and highlights" width="860" /></a>
+  <a href="https://azvd-personal-website.pages.dev/about/"><img src="./github-stats-detail.svg" alt="GitHub contributions, activity, languages and highlights" width="860" /></a>
 </p>
 
 <p align="center">
