@@ -23,9 +23,6 @@
   <a href="https://www.bilibili.com/video/BV1uzpG6yEvC"><img src="./github-video-3.svg" alt="ESP32 P4 Live2D轉換工具 — Bilibili · 46 views · Oct 10, 2026" width="415" /></a>
   <a href="https://www.bilibili.com/video/BV1Axgg6aEfV"><img src="./github-video-4.svg" alt="Live2D 運行在ESP32 P4 800x480 — Bilibili · 220 views · Aug 15, 2026" width="415" /></a>
 </p>
-<p align="center">
-  <a href="https://azvd-personal-website.pages.dev"><strong>View more video →</strong></a>
-</p>
 <!-- videos:end -->
 
 <!-- apps:start -->
@@ -42,6 +39,6 @@
 </p>
 
 <p align="center">
-  <a href="https://azvd-personal-website.pages.dev/en/apps/"><strong>View more apps →</strong></a>
+  <a href="https://azvd-personal-website.pages.dev"><strong>View more apps →</strong></a>
 </p>
 <!-- apps:end -->
