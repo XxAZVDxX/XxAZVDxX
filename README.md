@@ -25,6 +25,11 @@
 </p>
 <!-- videos:end -->
 
+<p align="center">
+  <a href="https://azvd-personal-website.pages.dev"><strong>View more videos →</strong></a>
+</p>
+<!-- apps:end -->
+
 <!-- apps:start -->
 ## Apps I Build
 
@@ -39,6 +44,6 @@
 </p>
 
 <p align="center">
-  <a href="https://azvd-personal-website.pages.dev"><strong>View more apps →</strong></a>
+  <a href="https://azvd-personal-website.pages.dev/en/apps/"><strong>View more apps →</strong></a>
 </p>
 <!-- apps:end -->
