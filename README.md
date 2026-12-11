@@ -27,17 +27,7 @@
 <p align="center">
   <a href="https://azvd-personal-website.pages.dev"><strong>View more videos →</strong></a>
 </p>
-<!-- apps:end -->
-
-<p align="center">
-  <a href="https://azvd-personal-website.pages.dev"><strong>View more videos →</strong></a>
-</p>
-<!-- apps:end -->
-
-<p align="center">
-  <a href="https://azvd-personal-website.pages.dev"><strong>View more videos →</strong></a>
-</p>
-<!-- apps:end -->
+<!-- videos:end -->
 
 <!-- apps:start -->
 ## Apps I Build
