@@ -15,8 +15,8 @@
 ## Latest Videos
 
 <p align="center">
-  <a href="https://www.bilibili.com/video/BV1jmJ469EcA"><img src="./github-video-1.svg" alt="ESP32 P4 小智AI + Live2D — Bilibili · 63 views · Oct 16, 2026" width="415" /></a>
-  <a href="https://www.youtube.com/shorts/jEbOK2yJc9c"><img src="./github-video-2.svg" alt="ESP32 P4 run Xiaozhi AI (小智Al） + Live2D — YouTube · 138 views · Oct 16, 2026" width="415" /></a>
+  <a href="https://www.bilibili.com/video/BV1jmJ469EcA"><img src="./github-video-1.svg" alt="ESP32 P4 小智AI + Live2D — Bilibili · 64 views · Oct 16, 2026" width="415" /></a>
+  <a href="https://www.youtube.com/shorts/jEbOK2yJc9c"><img src="./github-video-2.svg" alt="ESP32 P4 run Xiaozhi AI (小智Al） + Live2D — YouTube · 139 views · Oct 16, 2026" width="415" /></a>
 </p>
 
 <p align="center">
@@ -24,6 +24,11 @@
   <a href="https://www.bilibili.com/video/BV1Axgg6aEfV"><img src="./github-video-4.svg" alt="Live2D 運行在ESP32 P4 800x480 — Bilibili · 220 views · Aug 15, 2026" width="415" /></a>
 </p>
 <!-- videos:end -->
+
+<p align="center">
+  <a href="https://azvd-personal-website.pages.dev"><strong>View more videos →</strong></a>
+</p>
+<!-- apps:end -->
 
 <p align="center">
   <a href="https://azvd-personal-website.pages.dev"><strong>View more videos →</strong></a>
