@@ -15,13 +15,13 @@
 ## Latest Videos
 
 <p align="center">
-  <a href="https://www.youtube.com/watch?v=WtN-vQCkbCs"><img src="./github-video-1.svg" alt="ASUS W8055-EB 50W Wireless Charging Module, CANBUS connect. (車載無線充電模塊) — YouTube · 3 views · Dec 21, 2026" width="415" /></a>
-  <a href="https://www.bilibili.com/video/BV1jmJ469EcA"><img src="./github-video-2.svg" alt="ESP32 P4 小智AI + Live2D — Bilibili · 70 views · Oct 16, 2026" width="415" /></a>
+  <a href="https://www.bilibili.com/video/BV1ecSczNEbK"><img src="./github-video-1.svg" alt="ASUS W8055-EB 50W車載無線充電模塊，CANBUS連接 — Bilibili · 2 views · Dec 21, 2026" width="415" /></a>
+  <a href="https://www.youtube.com/watch?v=WtN-vQCkbCs"><img src="./github-video-2.svg" alt="ASUS W8055-EB 50W Wireless Charging Module, CANBUS connect. (車載無線充電模塊) — YouTube · 5 views · Dec 21, 2026" width="415" /></a>
 </p>
 
 <p align="center">
-  <a href="https://www.youtube.com/shorts/jEbOK2yJc9c"><img src="./github-video-3.svg" alt="ESP32 P4 run Xiaozhi AI (小智Al） + Live2D — YouTube · 154 views · Oct 16, 2026" width="415" /></a>
-  <a href="https://www.bilibili.com/video/BV1uzpG6yEvC"><img src="./github-video-4.svg" alt="ESP32 P4 Live2D轉換工具 — Bilibili · 50 views · Oct 10, 2026" width="415" /></a>
+  <a href="https://www.bilibili.com/video/BV1jmJ469EcA"><img src="./github-video-3.svg" alt="ESP32 P4 小智AI + Live2D — Bilibili · 70 views · Oct 16, 2026" width="415" /></a>
+  <a href="https://www.youtube.com/shorts/jEbOK2yJc9c"><img src="./github-video-4.svg" alt="ESP32 P4 run Xiaozhi AI (小智Al） + Live2D — YouTube · 154 views · Oct 16, 2026" width="415" /></a>
 </p>
 
 <p align="center">
