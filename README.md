@@ -15,7 +15,7 @@
 ## Latest Videos
 
 <p align="center">
-  <a href="https://www.bilibili.com/video/BV1ecSczNEbK"><img src="./github-video-1.svg" alt="ASUS W8055-EB 50W車載無線充電模塊，CANBUS連接 — Bilibili · 14 views · Dec 21, 2026" width="415" /></a>
+  <a href="https://www.bilibili.com/video/BV1ecSczNEbK"><img src="./github-video-1.svg" alt="ASUS W8055-EB 50W車載無線充電模塊，CANBUS連接 — Bilibili · 15 views · Dec 21, 2026" width="415" /></a>
   <a href="https://www.youtube.com/watch?v=WtN-vQCkbCs"><img src="./github-video-2.svg" alt="ASUS W8055-EB 50W Wireless Charging Module, CANBUS connect. (車載無線充電模塊) — YouTube · 11 views · Dec 21, 2026" width="415" /></a>
 </p>
 
