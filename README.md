@@ -20,7 +20,7 @@
 </p>
 
 <p align="center">
-  <a href="https://www.bilibili.com/video/BV1jmJ469EcA"><img src="./github-video-3.svg" alt="ESP32 P4 小智AI + Live2D — Bilibili · 70 views · Oct 16, 2026" width="415" /></a>
+  <a href="https://www.bilibili.com/video/BV1jmJ469EcA"><img src="./github-video-3.svg" alt="ESP32 P4 小智AI + Live2D — Bilibili · 71 views · Oct 16, 2026" width="415" /></a>
   <a href="https://www.youtube.com/shorts/jEbOK2yJc9c"><img src="./github-video-4.svg" alt="ESP32 P4 run Xiaozhi AI (小智Al） + Live2D — YouTube · 159 views · Oct 16, 2026" width="415" /></a>
 </p>
 
